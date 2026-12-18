@@ -1,0 +1,181 @@
+[
+  {
+    "model": "taller.cliente",
+    "pk": 1,
+    "fields": {
+      "rut": "12345678-5",
+      "nombre": "Juan Pérez",
+      "correo": "juan.perez@correo.cl",
+      "telefono": "+56911112222"
+    }
+  },
+  {
+    "model": "taller.cliente",
+    "pk": 2,
+    "fields": {
+      "rut": "9876543-3",
+      "nombre": "Ana Soto",
+      "correo": "ana.soto@correo.cl",
+      "telefono": "+56933334444"
+    }
+  },
+  {
+    "model": "taller.cliente",
+    "pk": 3,
+    "fields": {
+      "rut": "11247533-8",
+      "nombre": "Luis Morales",
+      "correo": "luis.morales@correo.cl",
+      "telefono": "+56923786212"
+    }
+  },
+  {
+    "model": "taller.categoriaservicio",
+    "pk": 1,
+    "fields": {
+      "nombre": "Mantención preventiva",
+      "descripcion": "Cambio de aceite, filtros y revisión general.",
+      "activa": true
+    }
+  },
+  {
+    "model": "taller.categoriaservicio",
+    "pk": 2,
+    "fields": {
+      "nombre": "Reparación de frenos",
+      "descripcion": "Cambio de pastillas, discos y revisión del sistema de frenos.",
+      "activa": true
+    }
+  },
+  {
+    "model": "taller.categoriaservicio",
+    "pk": 3,
+    "fields": {
+      "nombre": "Latonería y pintura",
+      "descripcion": "Servicio suspendido temporalmente.",
+      "activa": false
+    }
+  },
+  {
+    "model": "taller.vehiculo",
+    "pk": 1,
+    "fields": {
+      "patente": "BJKL12",
+      "marca": "Toyota",
+      "modelo": "Yaris",
+      "anio": 2018,
+      "propietario": 1
+    }
+  },
+  {
+    "model": "taller.vehiculo",
+    "pk": 2,
+    "fields": {
+      "patente": "FGHT34",
+      "marca": "Chevrolet",
+      "modelo": "Sail",
+      "anio": 2020,
+      "propietario": 1
+    }
+  },
+  {
+    "model": "taller.vehiculo",
+    "pk": 3,
+    "fields": {
+      "patente": "PRSV56",
+      "marca": "Hyundai",
+      "modelo": "Accent",
+      "anio": 2015,
+      "propietario": 2
+    }
+  },
+  {
+    "model": "taller.vehiculo",
+    "pk": 4,
+    "fields": {
+      "patente": "WXZB78",
+      "marca": "Kia",
+      "modelo": "Morning",
+      "anio": 2022,
+      "propietario": 3
+    }
+  },
+  {
+    "model": "taller.ordentrabajo",
+    "pk": 1,
+    "fields": {
+      "folio": "OT-0001",
+      "vehiculo": 1,
+      "categoria": 1,
+      "diagnostico": "",
+      "costo_total": "45000.00",
+      "estado": "INGRESADA",
+      "fecha_creacion": "2026-12-08T09:15:00Z"
+    }
+  },
+  {
+    "model": "taller.ordentrabajo",
+    "pk": 2,
+    "fields": {
+      "folio": "OT-0002",
+      "vehiculo": 3,
+      "categoria": 2,
+      "diagnostico": "",
+      "costo_total": "78500.00",
+      "estado": "INGRESADA",
+      "fecha_creacion": "2026-12-09T11:40:00Z"
+    }
+  },
+  {
+    "model": "taller.ordentrabajo",
+    "pk": 3,
+    "fields": {
+      "folio": "OT-0003",
+      "vehiculo": 2,
+      "categoria": 1,
+      "diagnostico": "Se detecta desgaste en correa de distribución.",
+      "costo_total": "120000.00",
+      "estado": "EN_REPARACION",
+      "fecha_creacion": "2026-12-10T08:30:00Z"
+    }
+  },
+  {
+    "model": "taller.ordentrabajo",
+    "pk": 4,
+    "fields": {
+      "folio": "OT-0004",
+      "vehiculo": 4,
+      "categoria": 2,
+      "diagnostico": "Pastillas delanteras al límite, se reemplazan discos.",
+      "costo_total": "95000.00",
+      "estado": "EN_REPARACION",
+      "fecha_creacion": "2026-12-11T10:05:00Z"
+    }
+  },
+  {
+    "model": "taller.ordentrabajo",
+    "pk": 5,
+    "fields": {
+      "folio": "OT-0005",
+      "vehiculo": 1,
+      "categoria": 2,
+      "diagnostico": "Cambio de pastillas y rectificado de discos completado.",
+      "costo_total": "86000.00",
+      "estado": "FINALIZADA",
+      "fecha_creacion": "2026-12-05T14:20:00Z"
+    }
+  },
+  {
+    "model": "taller.ordentrabajo",
+    "pk": 6,
+    "fields": {
+      "folio": "OT-0006",
+      "vehiculo": 3,
+      "categoria": 1,
+      "diagnostico": "Mantención de 30.000 km realizada sin observaciones.",
+      "costo_total": "52000.00",
+      "estado": "FINALIZADA",
+      "fecha_creacion": "2026-12-03T16:45:00Z"
+    }
+  }
+]
